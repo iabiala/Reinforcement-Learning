@@ -1,8 +1,8 @@
-from envv import PowerGridEnv
+from envv_constraints import PowerGridMoreConstraintsEnv
 import numpy as np
 
 # Create environment
-env = PowerGridEnv()
+env = PowerGridMoreConstraintsEnv()
 
 # Test random action
 obs, info = env.reset()
